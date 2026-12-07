@@ -7,7 +7,7 @@ description: "大江優真（Yuma Oe）の論文一覧です。"
 ---
 
 ## 国際会議論文（査読付き）
-1. **Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation**, <u>Yuma Oe</u>, Yuro Kanada, Katsumi Tanaka, Yoshiyuki Shoji, Proc. The 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027) of to appear, 2027.
+1. **Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation**, <u>Yuma Oe</u>, Yuro Kanada, Katsumi Tanaka, Yoshiyuki Shoji, Proc. of The 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027) of to appear, 2027.
 
 2. **Asymmetric Pipeline for Dataset Construction and Situation-aware Generative Outfit Retrieval Leveraging Differences in Task Difficulty**, <u>Yuma Oe</u>, Katsumi Tanaka, Yoshiyuki Shoji, Proc. of The 16th ACM International Conference on Multimedia Retrieval (ICMR2026), pp. 2607 – 2615, 2026.
 

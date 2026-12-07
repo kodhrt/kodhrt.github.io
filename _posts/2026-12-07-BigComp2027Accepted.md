@@ -24,6 +24,6 @@ BigComp2027は、来年1月25日から28日にかけて、日本の博多で開�
 
 今回採録された論文の書誌情報は以下の通りです。
 
-**Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation**, Yuma Oe, Yuro Kanada, Katsumi Tanaka, Yoshiyuki Shoji, Proc. The 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027) of to appear, 2027.
+**Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation**, Yuma Oe, Yuro Kanada, Katsumi Tanaka, Yoshiyuki Shoji, Proc. of The 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027) of to appear, 2027.
 
 BigComp2027については、[公式サイト](https://bigcomp2027-website.pages.dev/){:target="_blank"}をご覧ください。
