@@ -7,18 +7,20 @@ description: "大江優真（Yuma Oe）の論文一覧です。"
 ---
 
 ## 国際会議論文（査読付き）
-1. **Asymmetric Pipeline for Dataset Construction and Situation-aware Generative Outfit Retrieval Leveraging Differences in Task Difficulty**, <u>Yuma Oe</u>, Katsumi Tanaka, Yoshiyuki Shoji, Proc. of The 16th ACM International Conference on Multimedia Retrieval (ICMR2026), to appear, 2026.
+1. **Situ-Fashion: A Multimodal Situation-to-Fashion Dataset for Contextual Outfit Generation**, <u>Yuma Oe</u>, Yuro Kanada, Katsumi Tanaka, Yoshiyuki Shoji, Proc. The 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027) of to appear, 2027.
 
-2. **Retrieval of LoRA Models based on Layer-Wise Weight Embedding without Metadata**, Yuro Kanada, <u>Yuma Oe</u>, Huu-Long Pham, Makoto P. Kato, Hiroaki Ohshima, Sumio Fijita, Yoshiyuki Shoji, Proc. of The 16th ACM International Conference on Multimedia Retrieval (ICMR2026), to appear, 2026.
+2. **Asymmetric Pipeline for Dataset Construction and Situation-aware Generative Outfit Retrieval Leveraging Differences in Task Difficulty**, <u>Yuma Oe</u>, Katsumi Tanaka, Yoshiyuki Shoji, Proc. of The 16th ACM International Conference on Multimedia Retrieval (ICMR2026), pp. 2607 – 2615, 2026.
 
-3. **Can Stable Diffusion Recommend Outfits?: Outfit Recommendation from Fashion Item Images via Generative AI**, 
+3. **Retrieval of LoRA Models based on Layer-Wise Weight Embedding without Metadata**, Yuro Kanada, <u>Yuma Oe</u>, Huu-Long Pham, Makoto P. Kato, Hiroaki Ohshima, Sumio Fijita, Yoshiyuki Shoji, Proc. of The 16th ACM International Conference on Multimedia Retrieval (ICMR2026), pp. 2818 – 2825, 2026.
+
+4. **Can Stable Diffusion Recommend Outfits?: Outfit Recommendation from Fashion Item Images via Generative AI**, 
 <u>Yuma Oe</u>, Yoshiyuki Shoji, Proc. of The 27th International Conference on Information Integration and Web Intelligence (iiWAS2025), pp. 443 - 457, 2025. [\[pdf\]](https://shoji-lab.jp/research_paper/iiWAS2025_Oe_FasionByStableDiffusin.pdf){:target="_blank"}
 
-4. **Image-Generation AI Model Retrieval by Contrastive Learning-based Style Distance Calculation**, 
+5. **Image-Generation AI Model Retrieval by Contrastive Learning-based Style Distance Calculation**, 
 Vu Thi Ngoc Anh, Yoshiyuki Shoji , <u>Yuma Oe</u>, Huu Long Pham, Hiroaki Ohshima, Proc. of The 31st International Conference on Multimedia Modeling (MMM 2025), pp.101–114, 2025. [\[pdf\]](https://shoji-lab.jp/research_paper/mmm2024_Anh_LoRASearch.pdf){:target="_blank"}
 
 ## 論文誌論文（査読付き）
-2. **画像の生成とキャプショニングの粒度差に注目した生成的アノテーションによるシチュエーションからのコーディネート検索**, <u>大江 優真</u>, 田中 克己, 莊司 慶行, 情報処理学会論文誌データベース(IPSJ-TOD), 112号, 2026.
+1. **画像の生成とキャプショニングの粒度差に注目した生成的アノテーションによるシチュエーションからのコーディネート検索**, <u>大江 優真</u>, 田中 克己, 莊司 慶行, 情報処理学会論文誌データベース(IPSJ-TOD), 112号, 2026.
 
 ## 国内会議・ワークショップ等
 1. **シチュエーション適合性の視覚的要件分解に基づくVisual Question Answeringを介した生成コーディネート画像評価**, <u>大江 優真</u>, 田中 克己, 莊司 慶行, ARG 第22回Webインテリジェンスとインタラクション研究会（ARG WI2研究会）, 2026.
