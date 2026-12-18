@@ -85,7 +85,11 @@ WEARの新機能開発に従事
 IR Reading 2024秋の公式サイトは[こちら](https://sigirtokyo.github.io/post/2024-11-09-irreading_2024fall/){:target="_blank"}。
 
 ## Datasets
-1. ### OOTM Dataset v1
+1. ### Situ-Fashion16k
+2026年12月  
+リンク: [https://github.com/shoji-lab/Situ-Fashion16k_dataset_Oe_v1](https://github.com/shoji-lab/Situ-Fashion16k_dataset_Oe_v1){:target="_blank"}
+
+2. ### OOTM Dataset v1
 2026年5月  
 リンク: [https://github.com/shoji-lab/OOTM_dataset_Oe_v1](https://github.com/shoji-lab/OOTM_dataset_Oe_v1){:target="_blank"}
 
