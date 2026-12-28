@@ -19,6 +19,9 @@ description: "大江優真（Yuma Oe）の論文一覧です。"
 5. **Image-Generation AI Model Retrieval by Contrastive Learning-based Style Distance Calculation**, 
 Vu Thi Ngoc Anh, Yoshiyuki Shoji , <u>Yuma Oe</u>, Huu Long Pham, Hiroaki Ohshima, Proc. of The 31st International Conference on Multimedia Modeling (MMM 2025), pp.101–114, 2025. [\[pdf\]](https://shoji-lab.jp/research_paper/mmm2024_Anh_LoRASearch.pdf){:target="_blank"}
 
+## 国際会議論文（査読なし）
+1. **Shizud-AI at the NTCIR-19 ModelRetrieval Task: Weight-Based Image-to-LoRA Retrieval with Global and Token-Level Matching**, Yuro Kanada, <u>Yuma Oe</u>, Daichi Sugita, Yoshiyuki Shoji, Proc. of the 19th NTCIR Conference on Evaluation of Information Access Technologie (NTCIR 2027), pp. 523 – 530, 2027.
+
 ## 論文誌論文（査読付き）
 1. **画像の生成とキャプショニングの粒度差に注目した生成的アノテーションによるシチュエーションからのコーディネート検索**, <u>大江 優真</u>, 田中 克己, 莊司 慶行, 情報処理学会論文誌データベース(IPSJ-TOD), 112号, 2026.
 

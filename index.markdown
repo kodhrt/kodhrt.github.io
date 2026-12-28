@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Yuma Oe"
-date: 2026-12-18
+date: 2026-12-28
 permalink: /
 header:
   overlay_image: "./assets/img/others/profile_header.jpg"
